@@ -7,6 +7,6 @@ Welcome to our Project {name}. On this Page you will find our Documentary and ot
 
 ***
 ## Use Cases
-Use cases for our project which describes the use of our app in real life
+Use cases for our project which describes the use of our app in real life [click](https://github.com/mobileappdevhm19/apps4students-team-6/wiki/Use-Cases)
 ***
 
