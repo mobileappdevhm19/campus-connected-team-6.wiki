@@ -1,1 +1,0 @@
-![Isaeva_Tamara_Storyboard](https://user-images.githubusercontent.com/33312907/56664295-2a327700-66a8-11e9-892d-5ae29392382c.PNG)
