@@ -6,7 +6,7 @@ Welcome to our Project **Campus Connected**. On this Page you will find our Docu
 
 
 ## Use Cases
-Use cases for our project [click](https://github.com/mobileappdevhm19/apps4students-team-6/wiki/Use-Cases)
+Use cases for our project [click](https://github.com/mobileappdevhm19/apps4students-team-6/blob/master/docs/UseCases/usecases.txt)
 
 
 
