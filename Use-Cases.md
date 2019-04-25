@@ -1,1 +1,1 @@
-[https://github.com/mobileappdevhm19/apps4students-team-6/blob/master/docs/UseCases/User%20cases](click)
+[click](https://github.com/mobileappdevhm19/apps4students-team-6/blob/master/docs/UseCases/User%20cases)
