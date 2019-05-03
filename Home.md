@@ -8,10 +8,10 @@ Welcome to our Project **Campus Connected**. On this Page you will find our Docu
 ## Use Cases
 Use cases for our project [click](https://github.com/mobileappdevhm19/apps4students-team-6/blob/master/docs/UseCases/usecases.txt)
 
-## Mockup
-Horizontal Prototype, link to high fidelity prototype [click](https://www.justinmind.com/usernote/tests/40637782/40683221/40683223/index.html)
+## Horizontal Prototype
+Mockup, link to high fidelity prototype [click](https://www.justinmind.com/usernote/tests/40637782/40683221/40683223/index.html)
 
-Horizontal Prototype, static [click](https://github.com/mobileappdevhm19/campus-connected-team-6/blob/master/docs/Campus-Connected_mockup.pdf)
+Mockup, static [click](https://github.com/mobileappdevhm19/campus-connected-team-6/blob/master/docs/Campus-Connected_mockup.pdf)
 
 
 
