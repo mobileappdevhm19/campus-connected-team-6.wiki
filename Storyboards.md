@@ -1,5 +1,5 @@
 ## Sport activities
-![by Tamara](https://github.com/mobileappdevhm19/campus-connected-team-6/wiki/docs/Storyboards/Isaeva_Tamara_Storyboard.PNG)
+![by Tamara](https://github.com/mobileappdevhm19/campus-connected-team-6/wiki/docs/StoryBoards/Isaeva_Tamara_Storyboard.PNG)
 
 
 ## Fun activity
