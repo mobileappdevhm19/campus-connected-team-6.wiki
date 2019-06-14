@@ -4,7 +4,7 @@
 
 ![Unbenannt](https://user-images.githubusercontent.com/33312907/59522594-5d86ca80-8ecf-11e9-9a42-f685ad9c3181.PNG)
 
-## You can see all search  all events here 
+## You can see and search  all events here 
 ![Unbenannt](https://user-images.githubusercontent.com/33312907/59522784-d128d780-8ecf-11e9-8f12-b27593734728.PNG)
 
 ## Wenn man ein Event anklickt, kann man die Einzelheiten zu einem Event sich genauer anschauen
