@@ -1,8 +1,16 @@
-## LOGIN AND REGESTRATION PAGE
-Login and registration with HM E-Mail account only
+## Login and registration with HM E-Mail account only
 
 ![Unbenannt](https://user-images.githubusercontent.com/33312907/59521964-d2590500-8ecd-11e9-9fa7-cb1443f708bd.PNG)
 
 ![Unbenannt](https://user-images.githubusercontent.com/33312907/59522594-5d86ca80-8ecf-11e9-9a42-f685ad9c3181.PNG)
 
-## EVENT LIST/ EVENT SEARCH
+## You can see all search  all events here 
+![Unbenannt](https://user-images.githubusercontent.com/33312907/59522784-d128d780-8ecf-11e9-8f12-b27593734728.PNG)
+
+## Wenn man ein Event anklickt, kann man die Einzelheiten zu einem Event sich genauer anschauen
+
+![Unbenannt](https://user-images.githubusercontent.com/33312907/59522907-295fd980-8ed0-11e9-90df-6e1e3873fb7c.PNG)
+
+## Beim Erstellen eines Events müssen alle Felder ausgefüllt sein
+![Unbenannt](https://user-images.githubusercontent.com/33312907/59523292-33cea300-8ed1-11e9-8adf-28f2cf12dbfa.PNG)
+
