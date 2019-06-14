@@ -12,8 +12,11 @@ Github-Responsible Person: Junior Contreras
 ## GitHub Repository
 TODO!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
+## User Documentation
+[click]()
+
 ## Storyboards
- Here you can find all the Storyboards of all members of the Team [click](https://github.com/mobileappdevhm19/campus-connected-team-6/wiki/Storyboards)
+Here you can find all the Storyboards of all members of the Team [click](https://github.com/mobileappdevhm19/campus-connected-team-6/wiki/Storyboards)
 
 
 ## Use Cases
