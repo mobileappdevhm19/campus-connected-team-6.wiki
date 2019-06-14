@@ -10,7 +10,7 @@ Teamlead: Seif Sliti and Junior Contreras
 Github-Responsible Person: Junior Contreras
 
 ## GitHub Repository
-TODO!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
 
 ## User Documentation
 Here you can find user documentation [click](https://github.com/mobileappdevhm19/campus-connected-team-6/wiki/User-documentation)
