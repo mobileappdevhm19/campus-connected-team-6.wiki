@@ -3,6 +3,12 @@ Welcome to our Project **Campus Connected**. On this Page you will find our Docu
 ## Current status
 Here you can find our google slide presentation [click](https://docs.google.com/presentation/d/1LS1fM7ocX2rz1JICJASPhMGt4_5SVrIaHAJCmzixVUs/edit?ts=5d023fad#slide=id.p)
 
+## Team structure
+
+Teamlead: Seif Sliti and Junior Contreras
+
+Github-Responsible Person: Junior Contreras
+
 ## Storyboards
  Here you can find all the Storyboards of all members of the Team [click](https://github.com/mobileappdevhm19/campus-connected-team-6/wiki/Storyboards)
 
