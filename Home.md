@@ -1,7 +1,7 @@
 Welcome to our Project **Campus Connected**. On this Page you will find our Documentary and other related stuff to the Project itself
 
 ## Final Sprint
-Here you can find our google slide presentation for Final Sprint [click](https://docs.google.com/presentation/d/1NaOTV3WgObauvNevHfaPgxc7CWqhAEQt-yi2BIwsJSk/edit?ts=5d1e53dc#slide=id.g5bacf2ec63_0_114)
+Here you can find our google slide presentation for Final Sprint [click](https://docs.google.com/presentation/d/1NaOTV3WgObauvNevHfaPgxc7CWqhAEQt-yi2BIwsJSk/edit?usp=sharing)
 
 
 ## Sprint 2
